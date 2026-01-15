@@ -1,0 +1,16 @@
+# --- Environnement Virtuel (À ignorer absolument) ---
+.venv/
+venv/
+env/
+
+# --- Cache Python ---
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# --- Dossiers d'outils ---
+.vscode/
+.DS_Store
+
+# --- Fichiers de données (Si vous ne voulez pas les partager) ---
+# data_foot.csv (Décommentez si le fichier est privé)
